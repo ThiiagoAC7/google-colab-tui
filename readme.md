@@ -1,6 +1,7 @@
 # colab-tui
 
-> [!NOTE] Transparency: AI development tools were used in this repo. All outputs are reviewed.
+> [!NOTE] 
+> Transparency: AI development tools were used in this repo. All outputs are reviewed.
 
 `colab-tui` is a cross-platform terminal frontend for
 [`google-colab-cli`](https://github.com/googlecolab/google-colab-cli). Use it to monitor active
