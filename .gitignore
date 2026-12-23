@@ -1,0 +1,9 @@
+/colab-tui
+*.test
+*.out
+coverage.*
+*.swp
+*.swo
+*~
+.DS_Store
+/.pi/
