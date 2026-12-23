@@ -125,3 +125,7 @@ One-line instruction you can give an AI agent:
     signed out.
   - Live tailing uses one SSH session slot on the runtime and requires an SSH key accepted by Colab
     (`ed25519` or `ecdsa`).
+  - **TODO**: related to the `o` problem. It is possible to create a vm on `colab.research.google.com`,
+  then register it on `colab-cli` sessions, allowing it to pair them. A colab session can then be
+  handled via CLI (e.g. an AI Agent) or manually via the browser. Dont know if the opposite is
+  possible
